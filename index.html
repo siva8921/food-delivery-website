@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>FoodExpress | Home</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>FoodExpress</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="restaurants.html">Restaurants</a>
+        <a href="orders.html">Orders</a>
+        <a href="login.html">Login</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h2>Order Food Online</h2>
+    <p>From top restaurants near you</p>
+    <input type="text" placeholder="Enter your location">
+</section>
+
+<section class="section">
+    <h2 class="section-title">Popular Foods</h2>
+
+    <div class="food-list">
+
+        <div class="food-card">
+            <img src="biryani.jpg" alt="Biryani">
+            <h3>Biryani</h3>
+            <p>₹199</p>
+            <button onclick="orderPopup()">Order Now</button>
+        </div>
+
+        <div class="food-card">
+            <img src="pizza.jpg" alt="Pizza">
+            <h3>Pizza</h3>
+            <p>₹299</p>
+            <button onclick="orderPopup()">Order Now</button>
+        </div>
+
+        <div class="food-card">
+            <img src="burger.jpg" alt="Burger">
+            <h3>Burger</h3>
+            <p>₹149</p>
+            <button onclick="orderPopup()">Order Now</button>
+        </div>
+
+    </div>
+</section>
+
+<footer>© 2026 FoodExpress</footer>
+
+<!-- ✅ Order popup script (ADDED ONLY) -->
+<script>
+function orderPopup() {
+    alert("✅ Order placed successfully!\nThank you for ordering with FoodExpress.");
+}
+</script>
+
+</body>
+</html>
